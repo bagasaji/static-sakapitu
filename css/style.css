@@ -1098,60 +1098,73 @@ nav {
 /* =====================
    INTERIOR HIGHLIGHT
 ===================== */
+
 .interior-highlight {
   max-width: 1300px;
   margin: auto;
-  padding: 140px 24px;
+  padding: 100px 24px;
   display: grid;
   grid-template-columns: 1.2fr 1fr;
-  gap: 100px;
+  gap: 80px;
   align-items: center;
 }
 
-/* ===== GALLERY ===== */
+/* =====================
+   GALLERY LAYOUT
+===================== */
+
 .highlight-gallery {
   display: grid;
   grid-template-columns: 2fr 1fr;
-  gap: 24px;
+  gap: 20px;
 }
 
+/* SEMUA GAMBAR */
 .highlight-gallery img {
   width: 100%;
   object-fit: cover;
-  border-radius: 28px;
+  border-radius: 26px;
   box-shadow:
-    0 50px 120px rgba(0,0,0,.6),
+    0 30px 80px rgba(0,0,0,.55),
     inset 0 0 0 1px rgba(255,255,255,.06);
 }
 
-/* GAMBAR UTAMA */
+/* FOTO BESAR KIRI */
 .main-img {
-  height: 520px;
+  height: 480px; /* ⬅️ mirip awal */
 }
 
-/* GAMBAR SAMPING */
+/* FOTO KANAN (4 GAMBAR SEBELAHAN) */
 .side-imgs {
   display: grid;
-  grid-template-rows: 1fr 1fr;
-  gap: 24px;
+  grid-template-columns: repeat(2, 1fr); /* ⬅️ INI YANG DIUBAH */
+  grid-template-rows: repeat(2, 1fr);    /* ⬅️ INI JUGA */
+  gap: 20px;
+  height: 480px; /* ⬅️ TETAP */
 }
 
 .side-imgs img {
-  height: 248px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-/* ===== INFO ===== */
+
+/* =====================
+   INFO
+===================== */
+
 .highlight-info h2 {
-  font-size: 40px;
-  color: var(--interior-accent);
-  margin-bottom: 24px;
+  font-size: 38px;
+  color: #e0c28c;
+  margin-bottom: 22px;
 }
 
 .highlight-info p {
   color: #cfc7ba;
-  margin-bottom: 32px;
-  line-height: 1.8;
   font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 28px;
 }
 
 .highlight-info ul {
@@ -1171,7 +1184,36 @@ nav {
   content: "—";
   position: absolute;
   left: 0;
-  color: var(--interior-accent);
+  color: #e0c28c;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media (max-width: 768px) {
+  .interior-highlight {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .highlight-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .main-img {
+    height: 300px;
+  }
+
+  .side-imgs {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  .side-imgs img {
+    height: 160px;
+  }
 }
 
 /* =====================
