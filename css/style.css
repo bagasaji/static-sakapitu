@@ -1131,7 +1131,7 @@ nav {
 
 /* FOTO BESAR KIRI */
 .main-img {
-  height: 480px; /* ⬅️ mirip awal */
+  height: 280px; /* ⬅️ mirip awal */
 }
 
 /* FOTO KANAN (4 GAMBAR SEBELAHAN) */
@@ -1140,7 +1140,7 @@ nav {
   grid-template-columns: repeat(2, 1fr); /* ⬅️ INI YANG DIUBAH */
   grid-template-rows: repeat(2, 1fr);    /* ⬅️ INI JUGA */
   gap: 20px;
-  height: 480px; /* ⬅️ TETAP */
+  height: 240px; /* ⬅️ TETAP */
 }
 
 .side-imgs img {
